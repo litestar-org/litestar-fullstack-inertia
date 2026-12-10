@@ -35,6 +35,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
+    environment: release
     steps:
       - uses: actions/checkout@v7
       # Setup .npmrc file to publish to npm
