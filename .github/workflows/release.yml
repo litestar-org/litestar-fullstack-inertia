@@ -213,6 +213,7 @@ jobs:
       - build-binaries
     permissions:
       contents: write
+    environment: release
     steps:
       - uses: actions/checkout@v7
         with:
